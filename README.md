@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ghazi 👋
 
-<!--
-**GHAZIHUB/GHAZIHUB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python tools and practice web development and software testing.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [File Organizer](https://github.com/GHAZIHUB/file_organizer) — Organizes files by type.
+- [Excel CSV Cleaner](https://github.com/GHAZIHUB/excel_csv_cleaner) — Cleans and standardizes CSV data.
+- [File Merger](https://github.com/GHAZIHUB/file_merger) — Merges files.
+- [PDF Tools](https://github.com/GHAZIHUB/pdf_tools) — PDF utilities.
+- [Excel Report](https://github.com/GHAZIHUB/excel_report) — Creates reports from spreadsheet data.
+- [Book Scraper](https://github.com/GHAZIHUB/book_scraper) — Practices collecting information from web pages.
+- [Landing Page](https://github.com/GHAZIHUB/landing_page) — A responsive landing page.
+- [QA Test Report](https://github.com/GHAZIHUB/qa_test_report) — Manual testing findings and report.
